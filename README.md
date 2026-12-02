@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg?ref=41fw6r6c)
-![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/hajilok/u-shino-name-the-final-boss-bba81f6d/rank.svg?ref=41fw6r6c)
-![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/hajilok/u-shino-name-the-final-boss-bba81f6d/reward.svg?ref=41fw6r6c)
+[![make.fun · u-shino-name-the-final-boss-bba81f6d](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?ref=41fw6r6c)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/hajilok/u-shino-name-the-final-boss-bba81f6d/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?ref=41fw6r6c)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/hajilok/u-shino-name-the-final-boss-bba81f6d/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?ref=41fw6r6c)
 
 # Veyra Ruinmother
 
